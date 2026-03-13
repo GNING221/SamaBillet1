@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SamaBillet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo (image) -->
+            <a href="index.html" class="logo">
+                <img src="LOGOS/LOGO-SAMABILLET.png"
+                    alt="SamaBillet Logo"
+                    class="logo-img">
+            </a>
+
+            <!-- Menu de navigation (liens) -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="reservation.html" class="nav-link active">Réservation</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Bouton hamburger pour mobile -->
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+
+    <!-- Section Formulaire de réservation -->
+    <section class="reservation-section">
+        <div class="container">
+            <h2 class="section-title"><span class="highlight">Réservez votre billet</span></h2>
+            <p class="section-subtitle">Nos <span class="underline">7 lignes</span> disponibles</p>
+
+            <form id="reservation-form" class="reservation-form" action="https://formspree.io/f/votre-endpoint" method="POST">
+
+                <!-- Nom complet -->
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                </div>
+
+                <!-- Depart -->
+                <div class="form-group">
+                    <label for="depart">Départ</label>
+                    <select id="depart" name="depart" required>
+                        <option value="" disabled selected>Choisissez une ville</option>
+                        <option value="Dakar">Dakar</option>
+                        <option value="Mbour">Mbour</option>
+                        <option value="Saint-Louis">Saint-Louis</option>
+                        <option value="Tambacounda">Tambacounda</option>
+                        <option value="Kolda">Kolda</option>
+                        <option value="Ziguinchor">Ziguinchor</option>
+                        <option value="Kaolack">Kaolack</option>
+                    </select>
+                </div>
+
+                <!-- Arrivée -->
+                <div class="form-group">
+                    <label for="arrive">Arrivée</label>
+                    <select id="arrive" name="arrive" required>
+                        <option value="" disabled selected>Choisissez une ville</option>
+                        <option value="Dakar">Dakar</option>
+                        <option value="Mbour">Mbour</option>
+                        <option value="Saint-Louis">Saint-Louis</option>
+                        <option value="Tambacounda">Tambacounda</option>
+                        <option value="Kolda">Kolda</option>
+                        <option value="Ziguinchor">Ziguinchor</option>
+                        <option value="Kaolack">Kaolack</option>
+                    </select>
+                </div>
+
+                <!-- Date -->
+                <div class="form-group">
+                    <label for="date">Date de voyage</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <!-- Nombre de billets -->
+                <div class="form-group">
+                    <label for="billets">Nombre de billets</label>
+                    <input type="number" id="billets" name="billets" min="1" value="1" required>
+                </div>
+
+                <!-- Numéro WhatsApp -->
+                <div class="form-group">
+                    <label for="whatsapp">Numéro WhatsApp</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="+221 77 123 45 67" required>
+                </div>
+
+                <!-- Bouton de soumission -->
+                <button type="submit" id="submit-btn" class="btn-submit">Envoyer</button>
+            </form>
+
+            <!-- Message de confirmation (optionnel) -->
+            <div id="form-message" class="form-message"></div>
+        </div>
+    </section>
+
+
+
+
+        <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo et description -->
+            <div class="footer-brand">
+                <h3 class="footer-logo">Sama<span class="highlight">Billet</span></h3>
+                <p class="footer-description">
+                    La plateforme leader de réservation de transport inter-urbain au Sénégal.
+                </p>
+            </div>
+
+            <!-- Liens rapides -->
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="reservation.html">Réservation</a></li>
+                    <li><a href="reservation.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="footer-social">
+                <h4>Suivez-nous</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="tiktok"><i class="fab fa-tiktok"></i></a>
+                    <!-- <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>  -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> SamaBillet. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+
+
+        <script src="script.js"></script>
+</body>
+</html>

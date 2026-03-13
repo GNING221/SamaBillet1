@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SamaBillet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo (image) -->
+            <a href="index.html" class="logo">
+                <img src="LOGOS/LOGO-SAMABILLET.png"
+                    alt="SamaBillet Logo"
+                    class="logo-img">
+            </a>
+
+            <!-- Menu de navigation (liens) -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Accueil</a></li>
+                    <li><a href="reservation.html" class="nav-link">Réservation</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Bouton hamburger pour mobile -->
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ACCUEIL -->
+    
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Réservez votre billet de transport <span class="highlight">inter-urbain au Sénégal</span></h1>
+            <p class="hero-subtitle">Simple. Rapide. Fiable.</p>
+            <a href="reservation.html" class="btn-reservation">Réservez</a>
+        </div>
+    </section>
+
+    
+
+    <!-- Section Partenaires -->
+    <section class="partners-section">
+        <div class="container">
+            <h2 class="section-title">Nos partenaires de transport</h2>
+            <p class="section-subtitle">
+                Nous travaillons avec des compagnies fiables pour vous offrir les meilleurs trajets.
+            </p>
+
+            <div class="partners-grid">
+                <!-- Logo 1 -->
+                <div class="partner-card">
+                    <img src="PARTENAIRES/logo-icone7.jpg" 
+                        alt="Partenaire A" 
+                        class="partner-logo">
+                </div>
+                <!-- Logo 2 -->
+                <div class="partner-card">
+                    <img src="PARTENAIRES/logo-icone7.jpg" 
+                        alt="Partenaire B" 
+                        class="partner-logo">
+                </div>
+                <!-- Logo 3 -->
+                <div class="partner-card">
+                    <img src="PARTENAIRES/logo-icone7.jpg" 
+                        alt="Partenaire C" 
+                        class="partner-logo">
+                </div>
+                <!-- Logo 4 -->
+                <div class="partner-card">
+                    <img src="PARTENAIRES/logo-icone7.jpg" 
+                        alt="Partenaire D" 
+                        class="partner-logo">
+                </div>
+                <!-- Logo 5 -->
+                <div class="partner-card">
+                    <img src="PARTENAIRES/logo-icone7.jpg" 
+                        alt="Partenaire E" 
+                        class="partner-logo">
+                </div>
+            </div>
+
+            <div class="partners-cta">
+                <a href="#" class="btn-outline">Voir toutes les compagnies</a>
+            </div>
+        </div>
+    </section>
+
+
+
+        <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo et description -->
+            <div class="footer-brand">
+                <h3 class="footer-logo">Sama<span class="highlight">Billet</span></h3>
+                <p class="footer-description">
+                    La plateforme leader de réservation de transport inter-urbain au Sénégal.
+                </p>
+            </div>
+
+            <!-- Liens rapides -->
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="reservation.html">Réservation</a></li>
+                    <li><a href="reservation.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="footer-social">
+                <h4>Suivez-nous</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="tiktok"><i class="fab fa-tiktok"></i></a>
+                    <!-- <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>  -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> SamaBillet. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
