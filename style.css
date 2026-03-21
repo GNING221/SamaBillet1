@@ -259,6 +259,410 @@ body {
 
 
 
+/* ===== SECTION NAVETTE AÉROPORT & LOCATION ===== */
+.shuttle-section {
+    position: relative;
+    height: 500px;
+    background-image: url('ACCUEIL/ARRIER PLAN/NAVETTE.png'); /* Image d'avion/aéroport */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* parallaxe léger */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* Superposition sombre */
+.shuttle-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.55); /* assombrit pour lisibilité */
+    z-index: 1;
+}
+
+.shuttle-container {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.shuttle-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    color: #FFFFFF;
+}
+
+.shuttle-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+    color: #f5f5f5;
+}
+
+/* Boutons */
+.shuttle-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-shuttle {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.btn-airport {
+    background-color: #0F9D58; /* vert */
+    color: #FFFFFF;
+    border: 2px solid #0F9D58;
+}
+
+.btn-airport:hover {
+    background-color: #0b7e45;
+    border-color: #0b7e45;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+
+.btn-rental {
+    background-color: #FFC107; /* jaune */
+    color: #1F2937; /* texte sombre pour contraste */
+    border: 2px solid #FFC107;
+}
+
+.btn-rental:hover {
+    background-color: #e0a800;
+    border-color: #e0a800;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .shuttle-section {
+        height: 400px;
+        background-attachment: scroll;
+    }
+    .shuttle-title {
+        font-size: 2rem;
+    }
+    .shuttle-subtitle {
+        font-size: 1.1rem;
+    }
+    .btn-shuttle {
+        padding: 0.8rem 1.8rem;
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .shuttle-title {
+        font-size: 1.7rem;
+    }
+    .shuttle-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+
+
+
+/* ===== SECTION RÉSERVATION NAVETTE AÉROPORT ===== */
+.airport-shuttle-section {
+    background-color: #F5F7FA; /* gris clair */
+    padding: 4rem 1rem;
+}
+
+.airport-shuttle-section .container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    padding: 2.5rem;
+}
+
+.airport-shuttle-section .section-title {
+    text-align: center;
+    color: #1F2937;
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.airport-shuttle-section .section-subtitle {
+    text-align: center;
+    color: #6B7280;
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Formulaire */
+.airport-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.airport-form .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.airport-form .form-group label {
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.airport-form .form-group input,
+.airport-form .form-group textarea {
+    padding: 0.8rem 1rem;
+    border: 2px solid #E5E7EB;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    background-color: #FFFFFF;
+    font-family: inherit;
+}
+
+.airport-form .form-group input:focus,
+.airport-form .form-group textarea:focus {
+    outline: none;
+    border-color: #FFC107; /* jaune */
+    box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.15);
+}
+
+/* Bouton */
+.airport-form .btn-submit {
+    background-color: #0F9D58; /* vert */
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.airport-form .btn-submit:hover {
+    background-color: #0b7e45; /* vert foncé */
+    transform: translateY(-2px);
+}
+
+.airport-form .btn-submit:active {
+    transform: translateY(0);
+}
+
+.airport-form .btn-submit.success {
+    background-color: #0F9D58; /* reste vert */
+}
+
+/* Message de confirmation */
+.form-message {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-weight: 500;
+    color: #0F9D58;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .airport-shuttle-section .container {
+        padding: 1.5rem;
+    }
+    .airport-shuttle-section .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+
+
+
+
+
+
+/* ===== SECTION LOCATION DE VOITURE ===== */
+.car-rental-section {
+    background-color: #F5F7FA; /* gris clair */
+    padding: 4rem 1rem;
+}
+
+.car-rental-section .container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    padding: 2.5rem;
+}
+
+.car-rental-section .section-title {
+    text-align: center;
+    color: #1F2937;
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.car-rental-section .section-subtitle {
+    text-align: center;
+    color: #6B7280;
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Formulaire */
+.rental-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.rental-form .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Deux colonnes pour les dates */
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-row .half {
+    flex: 1;
+}
+
+.rental-form .form-group label {
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.rental-form .form-group input,
+.rental-form .form-group select {
+    padding: 0.8rem 1rem;
+    border: 2px solid #E5E7EB;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    background-color: #FFFFFF;
+    font-family: inherit;
+}
+
+.rental-form .form-group input:focus,
+.rental-form .form-group select:focus {
+    outline: none;
+    border-color: #FFC107; /* jaune */
+    box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.15);
+}
+
+/* Groupe radio */
+.radio-group {
+    display: flex;
+    gap: 2rem;
+    margin-top: 0.5rem;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: normal;
+    cursor: pointer;
+    color: #1F2937;
+}
+
+.radio-label input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #0F9D58; /* vert */
+}
+
+/* Bouton */
+.rental-form .btn-submit {
+    background-color: #0F9D58; /* vert */
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.rental-form .btn-submit:hover {
+    background-color: #0b7e45;
+    transform: translateY(-2px);
+}
+
+.rental-form .btn-submit:active {
+    transform: translateY(0);
+}
+
+.rental-form .btn-submit.success {
+    background-color: #0F9D58;
+}
+
+.form-message {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-weight: 500;
+    color: #0F9D58;
+}
+
+#location {
+    background-color: #e0a800;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .car-rental-section .container {
+        padding: 1.5rem;
+    }
+    .car-rental-section .section-title {
+        font-size: 1.8rem;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .radio-group {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+}
+
+
+
+
+
 /* ===== SECTION PARTENAIRES ===== */
 .partners-section {
     background-color: #FFFFFF;

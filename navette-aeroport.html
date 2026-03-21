@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SamaBillet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <!-- Logo (image) -->
+            <a href="index.html" class="logo">
+                <img src="LOGOS/LOGO-SAMABILLET.png"
+                    alt="SamaBillet Logo"
+                    class="logo-img">
+            </a>
+
+            <!-- Menu de navigation (liens) -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Accueil</a></li>
+                    <li><a href="reservation.html" class="nav-link">Réservation</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Bouton hamburger pour mobile -->
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+
+    <!-- Section Réservation Navette Aéroport -->
+    <section class="airport-shuttle-section">
+        <div class="container">
+            <h2 class="section-title"><span class="highlight"> Réserver votre navette aéroport</span></h2>
+            <p class="section-subtitle">Départ de l'aéroport ou vers l'aéroport, réservez en quelques clics.</p>
+
+            <form id="airport-shuttle-form" class="airport-form" action="https://formspree.io/f/votre-endpoint" method="POST">
+                <!-- Nom complet -->
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                </div>
+
+                <!-- Adresse mail -->
+                <div class="form-group">
+                    <label for="email">Adresse mail</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required>
+                </div>
+
+                <!-- Numéro WhatsApp -->
+                <div class="form-group">
+                    <label for="whatsapp">Numéro WhatsApp</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="+221 70 802 00 00" required>
+                </div>
+
+                <!-- Adresse de prise en charge -->
+                <div class="form-group">
+                    <label for="pickup-address">Adresse de prise en charge</label>
+                    <input type="text" id="pickup-address" name="pickup-address" placeholder="Entrez votre adresse complète" required>
+                </div>
+
+                <!-- Date de départ -->
+                <div class="form-group">
+                    <label for="depart-date">Date de départ</label>
+                    <input type="date" id="depart-date" name="depart-date" required>
+                </div>
+
+                <!-- Heure de prise en charge -->
+                <div class="form-group">
+                    <label for="pickup-time">Heure de prise en charge</label>
+                    <input type="time" id="pickup-time" name="pickup-time" required>
+                </div>
+
+                <!-- Nombre de personnes -->
+                <div class="form-group">
+                    <label for="passengers">Nombre de personnes</label>
+                    <input type="number" id="passengers" name="passengers" min="1" value="1" required>
+                </div>
+
+                <!-- Poids des bagages -->
+                <div class="form-group">
+                    <label for="baggage-weight">Poids des bagages (kg)</label>
+                    <input type="number" id="baggage-weight" name="baggage-weight" min="0" step="0.5" value="0" required>
+                </div>
+
+                <!-- Bouton d'envoi -->
+                <button type="submit" id="submit-btn" class="btn-submit">Envoyer</button>
+            </form>
+
+            <!-- Message de confirmation -->
+            <div id="form-message" class="form-message"></div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Logo et description -->
+            <div class="footer-brand">
+                <h3 class="footer-logo">Sama<span class="highlight">Billet</span></h3>
+                <p class="footer-description">
+                    La plateforme leader de réservation de transport inter-urbain au Sénégal.
+                </p>
+            </div>
+
+            <!-- Liens rapides -->
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="reservation.html">Réservation</a></li>
+                    <li><a href="reservation.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="footer-social">
+                <h4>Suivez-nous</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="tiktok"><i class="fab fa-tiktok"></i></a>
+                    <!-- <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>  -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> SamaBillet. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
